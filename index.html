@@ -108,8 +108,9 @@
       margin-right: 16px;
     }
     details summary::-webkit-details-marker { display: none; }
-    details summary::before { content: "+ "; }
-    details[open] summary::before { content: "− "; }
+    details summary .toggle::before { content: "+ "; }
+    details[open] summary .toggle::before { content: "− "; }
+    .code-link { margin-left: 20px; }
     details p {
       margin: 10px 0 0;
       font-size: 1rem;
@@ -215,7 +216,7 @@
     <article class="project">
       <h3>Thanks, but Why? Strategic Recognition in Networks</h3>
       <details>
-        <summary>Abstract</summary>
+        <summary><span class="toggle">Abstract</span><a class="code-link" href="https://github.com/ameliegck/Thank-You">Code</a></summary>
         <p>
           I study acknowledgments as a record of informal collaboration and as a potential signal
           of quality. Using the acknowledgment sections of about 8,000 articles published in
@@ -235,9 +236,6 @@
           beyond any contribution they made to its quality.
         </p>
       </details>
-      <span class="project-links">
-        <a href="https://github.com/ameliegck/Thank-You">Code</a>
-      </span>
     </article>
 
 
