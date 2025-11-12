@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Name</title>
+  <meta name="description" content="Personal website of Your Name, economist.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --text: #1f2328;
+      --muted: #5c6670;
+      --accent: #1a5fb4;
+      --rule: #e3e6ea;
+      --bg: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Source Serif 4", Georgia, serif;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 64px 24px 80px;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* ---------- Header: photo left, name + bio right ---------- */
+    .intro {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 40px;
+      align-items: start;
+    }
+    .photo {
+      width: 220px;
+      height: 260px;
+      object-fit: cover;
+      border-radius: 6px;
+      display: block;
+      background: #eef0f3;
+    }
+    h1 {
+      font-size: 2.3rem;
+      font-weight: 600;
+      line-height: 1.15;
+      margin: 0 0 6px;
+    }
+    .role {
+      font-family: "Inter", system-ui, sans-serif;
+      font-size: 0.95rem;
+      color: var(--muted);
+      margin: 0 0 20px;
+    }
+    .bio p { margin: 0 0 14px; }
+    .links {
+      font-family: "Inter", system-ui, sans-serif;
+      font-size: 0.9rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 18px;
+      margin-top: 18px;
+    }
+
+    /* ---------- Ongoing work ---------- */
+    h2 {
+      font-family: "Inter", system-ui, sans-serif;
+      font-size: 0.85rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 64px 0 8px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--rule);
+    }
+    .project {
+      padding: 24px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+    .project h3 {
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin: 0 0 4px;
+      line-height: 1.35;
+    }
+    .coauthors {
+      font-style: italic;
+      color: var(--muted);
+      margin: 0 0 10px;
+      font-size: 1rem;
+    }
+    details summary {
+      font-family: "Inter", system-ui, sans-serif;
+      font-size: 0.85rem;
+      color: var(--accent);
+      cursor: pointer;
+      list-style: none;
+      display: inline-block;
+      margin-right: 16px;
+    }
+    details summary::-webkit-details-marker { display: none; }
+    details summary::before { content: "+ "; }
+    details[open] summary::before { content: "− "; }
+    details p {
+      margin: 10px 0 0;
+      font-size: 1rem;
+      color: #333a41;
+    }
+    .project-links {
+      font-family: "Inter", system-ui, sans-serif;
+      font-size: 0.85rem;
+      display: inline;
+    }
+    .project-links a { margin-right: 16px; }
+
+    footer {
+      margin-top: 56px;
+      font-family: "Inter", system-ui, sans-serif;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    /* ---------- Mobile ---------- */
+    @media (max-width: 640px) {
+      main { padding: 40px 20px 60px; }
+      .intro { grid-template-columns: 1fr; gap: 24px; }
+      .photo { width: 160px; height: 190px; }
+      h1 { font-size: 1.9rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+
+    <!-- ===================== INTRO ===================== -->
+    <section class="intro">
+      <!-- Replace placeholder.svg with your photo, e.g. photo.jpg -->
+      <img class="photo" src="placeholder.svg" alt="Photo of Your Name">
+
+      <div>
+        <h1>Your Name</h1>
+        <p class="role">PhD Candidate in Economics · University Name</p>
+
+        <div class="bio">
+          <p>
+            I am an economist working on [field, e.g. public finance and real estate].
+            My research studies [one-sentence description of your main question].
+          </p>
+          <p>
+            I use [methods/data, e.g. large administrative and firm-level ownership data]
+            to understand [what you want to learn]. Before my PhD, I [optional background].
+          </p>
+        </div>
+
+        <div class="links">
+          <a href="mailto:you@example.com">Email</a>
+          <a href="cv.pdf">CV</a>
+          <a href="https://github.com/your-username">GitHub</a>
+          <a href="https://scholar.google.com/">Google Scholar</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ONGOING WORK ===================== -->
+    <h2>Ongoing Work</h2>
+
+    <!-- Copy one <article> block per project. Delete the co-author line if solo. -->
+
+    <article class="project">
+      <h3>Who Owns Britain? Trusts in Property Ownership Chains</h3>
+      <p class="coauthors">with Co-Author Name</p>
+      <details>
+        <summary>Abstract</summary>
+        <p>
+          Paste your abstract here. A few sentences describing the question,
+          the data, the approach, and the main finding.
+        </p>
+      </details>
+      <span class="project-links">
+        <a href="https://github.com/your-username/trusts">Code</a>
+      </span>
+    </article>
+
+    <article class="project">
+      <h3>Thank You: Title of Your Solo Project</h3>
+      <details>
+        <summary>Abstract</summary>
+        <p>
+          Paste your abstract here. A few sentences describing the question,
+          the data, the approach, and the main finding.
+        </p>
+      </details>
+      <span class="project-links">
+        <a href="https://github.com/your-username/Thank-You">Code</a>
+      </span>
+    </article>
+
+    <article class="project">
+      <h3>Title of Third Project</h3>
+      <p class="coauthors">with Co-Author One and Co-Author Two</p>
+      <details>
+        <summary>Abstract</summary>
+        <p>
+          Paste your abstract here.
+        </p>
+      </details>
+      <span class="project-links">
+        <a href="#">Code</a>
+      </span>
+    </article>
+
+    <article class="project">
+      <h3>Title of Fourth Project</h3>
+      <details>
+        <summary>Abstract</summary>
+        <p>
+          Paste your abstract here.
+        </p>
+      </details>
+      <span class="project-links">
+        <a href="#">Code</a>
+      </span>
+    </article>
+
+    <footer>
+      Last updated December 2026
+    </footer>
+  </main>
+</body>
+</html>
